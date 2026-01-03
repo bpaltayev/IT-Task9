@@ -17,3 +17,5 @@ else:
         x = int(input("Enter number: "))
     a = s / n
     print(n, s, m, a)
+
+# it looks like I learned how to use git today
